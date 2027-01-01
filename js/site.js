@@ -13,7 +13,7 @@ f.onsubmit=e=>{e.preventDefault();
 const s=f.elements.serv.closest('label').firstChild.textContent;
 const t=[f.dataset.hi,v('msg'),s+(document.documentElement.lang.startsWith('fr')?'\u00a0: ':': ')+v('serv'),v('nom')+(v('ent')?'\n'+v('ent'):'')].join('\n\n');
 pre.textContent=t;cp.textContent=lab;f.querySelector('.res').hidden=false;
-location.href='mailto:services@optiflux.ca?subject='+encodeURIComponent(f.dataset.sub+(v('ent')||v('nom')))+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'))};
+location.href='mailto:contact@optiflux.com?subject='+encodeURIComponent(f.dataset.sub+(v('ent')||v('nom')))+'&body='+encodeURIComponent(t.replace(/\n/g,'\r\n'))};
 cp.onclick=async()=>{try{await navigator.clipboard.writeText(pre.textContent);cp.textContent=f.dataset.ok}catch{getSelection().selectAllChildren(pre)}}});
 // Un lien vers un service ouvre sa fiche
 const go=()=>{const h=location.hash.slice(1);
